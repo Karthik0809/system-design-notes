@@ -311,3 +311,7 @@ Short on time: read the [cheat sheet](01-fundamentals/00-interview-cheat-sheet-a
 - *System Design Interview, Vol. 1 and 2*, Alex Xu and Sahn Lam
 - Papers: Dynamo, Bigtable, GFS, Spanner, Chubby, Dapper, Kafka, Maglev
 - Engineering blogs: Netflix, Uber, Discord, Slack, Stripe, Cloudflare, Meta, LinkedIn
+
+## License
+
+MIT. See [LICENSE](LICENSE).
