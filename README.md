@@ -1,5 +1,7 @@
 # System Design Notes
 
+[![AI models](https://www.versyka.com/api/badge/Karthik0809/system-design-notes)](https://www.versyka.com/model-retirements#badge)
+
 Notes I use to prepare for system design interviews: a guided course built around one growing app, the core concepts, reusable patterns, 83 worked problems, front-end and object-oriented design sections, and a bank of practice questions with answers.
 
 Every problem uses the same layout so it is quick to revise:
